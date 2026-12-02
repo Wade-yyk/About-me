@@ -3,108 +3,151 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ke (Wade) Yang is an MEng student at the University of Waterloo interested in computer vision, vision-language models, and multimodal representation learning.">
+  <meta name="description" content="Ke (Wade) Yang at the University of Waterloo. Computer vision, 3D reconstruction, vision-language models, and multimodal learning.">
   <meta name="theme-color" content="#173d59">
   <meta property="og:title" content="Ke (Wade) Yang | Academic Homepage">
-  <meta property="og:description" content="Computer vision, vision-language models, and multimodal representation learning. Selected projects and academic background.">
+  <meta property="og:description" content="Computer vision and multimodal learning. Projects, education, and experience.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wade-yyk.github.io/About-me/">
   <link rel="canonical" href="https://wade-yyk.github.io/About-me/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261202">
+  <script src="script.js?v=20261202" defer></script>
   <title>Ke (Wade) Yang | Academic Homepage</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main"><span data-zh="跳到正文">Skip to content</span></a>
   <div class="page">
-    <aside class="profile" aria-label="Profile and navigation">
-      <a href="#about" class="wordmark" aria-label="Ke Yang, back to introduction">WY<span>.</span></a>
+    <aside class="profile" aria-label="Profile and navigation" data-zh-aria-label="个人信息与导航">
+      <div class="profile-top"><a href="#about" class="wordmark" aria-label="Ke Yang, introduction">WY<span>.</span></a><button class="language-toggle" type="button" id="language-toggle" aria-label="Switch to Chinese" aria-pressed="false" hidden>中文</button></div>
       <div class="profile-heading">
         <h1>Ke <span>(Wade)</span><br> Yang</h1>
-        <p class="position">MEng student<br> University of Waterloo</p>
-        <p class="location">Waterloo, Ontario, Canada</p>
+        <p data-zh="MEng 在读 · 系统设计工程" class="position">MEng student · Systems Design Engineering</p>
+        <p data-zh="滑铁卢大学" class="affiliation">University of Waterloo</p>
+        <p data-zh="加拿大 · 安大略省 · 滑铁卢" class="location">Waterloo, Ontario, Canada</p>
       </div>
-      <nav class="section-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Selected projects</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+      <nav class="section-nav" aria-label="Main navigation" data-zh-aria-label="主导航">
+        <a href="#about"><span data-zh="关于我">About</span></a>
+        <a href="#projects"><span data-zh="计算机视觉项目">Computer vision projects</span></a>
+        <a href="#other-projects"><span data-zh="其他项目">Other projects</span></a>
+        <a href="#education"><span data-zh="教育背景">Education</span></a>
+        <a href="#experience"><span data-zh="工作经历">Experience</span></a>
+        <a href="#contact"><span data-zh="联系我">Contact</span></a>
       </nav>
       <div class="profile-links">
-        <a class="cv-link" href="assets/Ke_Yang_CV.pdf?v=45b3feddf394" target="_blank" rel="noopener">Curriculum vitae <span>PDF</span></a>
+        <a class="cv-link" href="assets/Ke_Yang_CV.pdf?v=45b3feddf394" target="_blank" rel="noopener"><span data-zh="学术简历">Curriculum vitae</span> <span>PDF ↗</span></a>
         <div class="social-links">
-          <a href="https://github.com/Wade-yyk" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/ke-yang-6a8b082aa/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="mailto:k238yang@uwaterloo.ca">Email</a>
+          <a href="https://github.com/Wade-yyk" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ke-yang-6a8b082aa/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://orcid.org/0009-0002-0314-9751" target="_blank" rel="noopener" class="orcid-link"><span class="orcid-icon" aria-hidden="true">iD</span> ORCID ↗</a>
         </div>
       </div>
+      <div class="sidebar-contact" id="contact">
+        <h2 data-zh="联系我">Get in touch</h2>
+        <p data-zh="欢迎交流计算机视觉、多模态学习和研究机会。">I welcome conversations about computer vision, multimodal learning, and research opportunities.</p>
+        <a class="contact-email" href="mailto:k238yang@uwaterloo.ca">k238yang@uwaterloo.ca</a>
+      </div>
     </aside>
-
     <main id="main">
       <section class="intro" id="about" aria-labelledby="about-title">
-        <p class="eyebrow">Computer vision &amp; multimodal learning</p>
-        <h2 id="about-title">Learning to see.<br><em>Connecting modalities.</em></h2>
+        <h2 data-zh="关于我" id="about-title">About me</h2>
         <div class="about-copy">
-          <p>I am an MEng student in Systems Design Engineering at the <strong>University of Waterloo</strong>, where I previously completed a Bachelor of Computer Science with Distinction and an Artificial Intelligence Specialization.</p>
-          <p>My interests include <strong>computer vision</strong>, <strong>vision-language models</strong>, and <strong>multimodal representation learning</strong>. My projects span object detection, language-model adaptation, and the evaluation of AI systems.</p>
+          <p><span data-zh="我目前就读于">I am an MEng student in Systems Design Engineering at the</span> <strong><span data-zh="滑铁卢大学">University of Waterloo</span></strong><span data-zh="的系统设计工程 MEng 项目。本科同样毕业于滑铁卢大学，获得荣誉计算机科学学士学位、Distinction 荣誉及人工智能专业方向认证。">. I also completed my Honours Bachelor of Computer Science at Waterloo, with Distinction and an Artificial Intelligence Specialization.</span></p>
+          <p><span data-zh="我的主要兴趣是">My main interests are </span><strong class="research-keyword"><span data-zh="计算机视觉">computer vision</span></strong><span data-zh="、">, </span><strong class="research-keyword"><span data-zh="视觉语言模型">vision-language models</span></strong><span data-zh="以及">, and </span><strong class="research-keyword"><span data-zh="多模态表示学习">multimodal representation learning</span></strong><span data-zh="。我尤其关注模型如何从图像恢复场景几何，以及如何将视觉信息与语言联系起来。">. I am especially interested in how models recover scene geometry from images and connect visual information with language.</span></p>
         </div>
-        <div class="interests" aria-label="Research interests">
-          <span>Computer vision</span><span>Vision-language models</span><span>Multimodal learning</span>
-        </div>
+        <div class="interests" aria-label="Research interests" data-zh-aria-label="研究兴趣"><span data-zh="计算机视觉">Computer vision</span><span data-zh="视觉语言模型">Vision-language models</span><span data-zh="多模态学习">Multimodal learning</span></div>
       </section>
-
       <section id="projects" aria-labelledby="projects-title">
-        <div class="section-heading"><h2 id="projects-title">Selected projects</h2><span>2025–2026</span></div>
-        <article class="project">
-          <div class="project-category">Computer vision <span>Feb–Apr 2026</span></div>
-          <h3>Timmies Cup Detection</h3>
-          <p>Built a YOLOv8 object detector using a custom dataset of <strong>2,206 images</strong>. Combined annotation review, dataset versioning, CLIP/UMAP analysis, and experiment tracking to examine class overlap, distribution gaps, and augmentation effects.</p>
-          <p class="tools">PyTorch · YOLOv8 · CLIP · DVC · MLflow · Optuna</p>
-          <details><summary>Implementation notes</summary><div class="detail-copy"><p>Tracked experiments with MLflow and tuned optimization and augmentation settings across 15 Optuna trials. Evaluated augmentation effects on a held-out test split.</p></div></details>
-        </article>
-        <article class="project">
-          <div class="project-category">Language models <span>Dec 2025–Jun 2026</span></div>
-          <h3>Character-Consistent LLM Fine-Tuning</h3>
-          <p>Adapted Qwen1.5 7B/14B models using LoRA/QLoRA and more than <strong>2,000 OCR-derived instruction examples</strong>. Built a local chatbot with retrieval, conversational memory, controllable prompting, and WeChat integration.</p>
-          <p class="tools">Qwen1.5 · LoRA / QLoRA · RAG · OCR</p>
-        </article>
-        <article class="project">
-          <div class="project-category">AI evaluation &amp; security <span>Jun–Aug 2026</span></div>
-          <h3>SkillGuard</h3>
-          <p>Built an LLM-assisted static-analysis framework for detecting prompt injection, unsafe execution, and behavioral mismatches in AI-agent skills. Evaluated the framework on <strong>49 skill packages</strong> using a label-isolated evaluation pipeline.</p>
-          <p class="tools">Python · LLMs · Static analysis · Evaluation</p>
-        </article>
-        <details class="other-projects">
-          <summary>More projects</summary>
-          <div class="detail-copy">
-            <article class="compact-project"><div class="project-category">Speech synthesis <span>Mar 2026</span></div><h3>Joint Speech and Singing Voice Generation</h3><p>Reproduced a VITS-based joint speech-and-singing synthesis model from its published specification. Implemented factorized speaker and pitch priors, a length regulator, and formant-perturbation training.</p><p class="tools">Python · PyTorch · VITS</p></article>
-            <article class="compact-project"><div class="project-category">Computer graphics <span>Mar 2025</span></div><h3>OpenGL Animation Engine</h3><p>Built a custom OpenGL engine and a 22-second Minecraft-style animation, with skeletal animation, keyframe motion, cel shading, particle systems, and post-processing motion blur.</p><p class="tools">C++ · OpenGL · GLSL · Python</p></article>
-          </div>
-        </details>
-        <p class="section-note">Code and other work: <a href="https://github.com/Wade-yyk" target="_blank" rel="noopener">GitHub profile</a>.</p>
-      </section>
+        <div class="section-heading"><h2 data-zh="计算机视觉与图像处理" id="projects-title">Computer vision &amp; image processing</h2><span>2026</span></div>
+        <article class="project" id="timmies">
+<div class="project-category"><span data-zh="计算机视觉 · 团队项目">Computer vision · Team project</span> <span>2026</span></div>
+<h3 data-zh="Timmies 杯子检测">Timmies Cup Detection</h3>
+<p data-zh="与团队开发 YOLOv8 检测器，区分 Tim Hortons 杯子与其他杯子。我编写了数据分析和标注检查脚本，实现了同步更新边界框的数据增强，并参与模型重训练。">Developed a YOLOv8 detector with a team to distinguish Tim Hortons cups from other cups. I wrote dataset-analysis and annotation-checking scripts, implemented bounding-box-aware augmentation, and contributed to model retraining.</p>
+<p data-zh="针对袋子和招牌上的标志被误检为杯子的问题，团队补充了有针对性的背景样本。我们还增加了困难杯子样本，并比较 YOLOv8n 与 YOLOv8s。团队最终项目评估的 mAP@0.5 为 90.5%，mAP@0.5:0.95 为 80.3%。">To address false detections of logos on bags and signs, we added targeted background samples. We also added difficult cup examples and compared YOLOv8n with YOLOv8s. Our final project evaluation reported 90.5% mAP@0.5 and 80.3% mAP@0.5:0.95.</p>
+<p class="tools">Python · PyTorch · YOLOv8 · Albumentations · MLflow · Optuna · DVC</p>
+<div class="project-links"><a class="project-link" href="https://github.com/CGKL-12/yolo-project" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a><span data-zh="目前无法公开访问" class="link-note">Public access currently unavailable</span></div>
+<details><summary><span data-zh="实验说明">Experiment notes</span></summary><div class="detail-copy"><p data-zh="我用 UMAP 和属性共现分析检查数据缺口，还搭建了初版 Optuna 调参流程并运行多组配置。训练和模型选择由团队共同完成。上述指标来自最终项目评估，不能单独归因于某一项改动。">I used UMAP and attribute co-occurrence analysis to examine dataset gaps. I also built an initial Optuna tuning workflow and ran several configurations. Training and model selection were shared across the team. The reported metrics describe the final project evaluation; they do not isolate the effect of any single change.</p></div></details>
+</article><article class="project" id="reconstruction">
+<div class="project-category"><span data-zh="三维计算机视觉 · SYDE 671">3D computer vision · SYDE 671</span> <span>2026</span></div>
+<h3 data-zh="多视角三维重建">Multi-view 3D Reconstruction</h3>
+<p data-zh="实现相机几何、位姿估计、三角化和非线性优化，从图像恢复三维结构。我还将课程流程扩展到一组包含 13 张照片的手办数据，并检查了重建不完整的问题。">Implemented camera geometry, pose estimation, triangulation, and nonlinear refinement to recover 3D structure from images. I extended the coursework to 13 photographs of a figurine and examined the incomplete reconstruction.</p>
+<p data-zh="在仿射重建实验中，我比较了完整点集与近共面点集。通过重建误差和奇异值分析深度约束不足的问题，同时考虑点数和覆盖范围差异对结论的影响。">In an affine-reconstruction experiment, I compared full and nearly coplanar point sets. I examined reconstruction errors and singular values to understand weak depth constraints, while accounting for differences in point count and coverage.</p>
+<p class="tools">Python · NumPy · OpenCV · SVD · Multi-view geometry</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/reconstuct_the_world" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a></div>
 
+</article><article class="project" id="panoramas">
+<div class="project-category"><span data-zh="计算机视觉 · SYDE 671">Computer vision · SYDE 671</span> <span>2026</span></div>
+<h3 data-zh="特征匹配与全景拼接">Feature Matching &amp; Panorama Stitching</h3>
+<p data-zh="实现角点检测、特征筛选与匹配、鲁棒单应性估计和图像融合。使用相同参考视图和对应裁剪区域，比较手动与自动拼接的结果。">Implemented corner detection, feature selection and matching, robust homography estimation, and image blending. I compared manual and automatic stitching using the same reference view and matched image crops.</p>
+<p data-zh="我分析了相机平移和视差导致的对齐失败。报告解释了单一单应性为何难以对齐不同深度的场景，以及为何不能只用拟合点误差评价整幅全景图。">I analyzed alignment failures caused by camera translation and parallax. The report explains why a single homography can fail across different scene depths and why errors on fitting points alone are insufficient to assess a panorama.</p>
+<p class="tools">Python · OpenCV · Harris corners · ANMS · RANSAC</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/connect-the-world" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a></div>
+
+</article><article class="project" id="filters">
+<div class="project-category"><span data-zh="图像处理 · SYDE 671">Image processing · SYDE 671</span> <span>2026</span></div>
+<h3 data-zh="滤波、混合图像与多尺度融合">Filters, Hybrid Images &amp; Multiscale Blending</h3>
+<p data-zh="实现空间域与频率域滤波、混合图像和高斯／拉普拉斯金字塔融合。通过交互式对比展示频率与尺度对结果的影响。">Implemented spatial and frequency-domain filters, hybrid images, and Gaussian/Laplacian pyramid blending. Interactive comparisons show how frequency and scale affect the result.</p>
+<p data-zh="我记录了面部几何差异导致的混合图像失败案例，说明仅调整滤波参数无法解决这一限制。">I documented a hybrid-image failure caused by differences in facial geometry. This showed a limitation that changing filter parameters alone could not resolve.</p>
+<p class="tools">Python · NumPy · Fourier analysis · Image pyramids</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/fourier_help_me" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a></div>
+
+</article><article class="project" id="alignment">
+<div class="project-category"><span data-zh="图像处理 · SYDE 671">Image processing · SYDE 671</span> <span>2026</span></div>
+<h3 data-zh="历史照片彩色通道对齐">Photographic Colour-Channel Alignment</h3>
+<p data-zh="使用归一化互相关对齐历史底片中的独立彩色通道。高斯金字塔搜索用于处理较大偏移，并通过计时比较其与单尺度搜索的效率。">Aligned separate colour channels from historical photographic plates using normalized cross-correlation. A Gaussian-pyramid search handled larger offsets, and a timing comparison examined its efficiency relative to single-scale search.</p>
+<p data-zh="制作交互式网页，展示对齐结果、估计偏移和各金字塔层的搜索过程。">Built an interactive webpage to inspect the aligned images, estimated offsets, and the search path across pyramid levels.</p>
+<p class="tools">Python · NumPy · NCC · Gaussian pyramids · HTML/CSS</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/Photo-of-World" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a></div>
+
+</article>
+      </section>
+      <section id="other-projects" aria-labelledby="other-title">
+        <div class="section-heading"><h2 data-zh="其他项目" id="other-title">Other projects</h2><span>2025–2026</span></div>
+        <details class="other-projects" open><summary><span data-zh="语音合成、语言模型与 AI 评估">Speech synthesis, language models &amp; AI evaluation</span></summary><div class="detail-copy"><article class="compact-project" id="unisyn">
+<div class="project-category"><span data-zh="语音合成 · 模型复现">Speech synthesis · Reimplementation</span> <span>2026</span></div>
+<h3 data-zh="UniSyn 复现与中文语音合成比较">UniSyn Reimplementation &amp; Mandarin TTS Study</h3>
+<p data-zh="使用 PyTorch 非官方复现 UniSyn（AAAI 2023）。该模型基于 VITS，联合建模说话与歌唱，探索在某位说话人只有一种类型录音时如何共享模型。">Built an unofficial PyTorch reimplementation of UniSyn (AAAI 2023), a VITS-based model for joint speech and singing synthesis. The implementation explores how the two tasks can share a model when only one type of recording is available for a speaker.</p>
+<p data-zh="在相关的中文语音合成团队研究中，我参与文献检索、问题定义、模型复现与评估方案设计。团队使用共同的数据和声学指标比较基于 VITS 的架构。">In a related team study of Mandarin TTS, I contributed to the literature review, problem definition, model reproduction, and evaluation design. We compared VITS-based architectures using common data and acoustic metrics.</p>
+<p class="tools">Python · PyTorch · VITS · Text-to-speech</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/UniSyn_model" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a></div>
+
+</article><article class="compact-project" id="skillguard">
+<div class="project-category"><span data-zh="AI 评估与安全">AI evaluation &amp; security</span> <span>2026</span></div>
+<h3 data-zh="SkillGuard">SkillGuard</h3>
+<p data-zh="开发 LLM 辅助的静态分析框架，检查 AI 智能体技能包中的提示注入、不安全执行，以及声明行为与实现行为不一致的问题，为使用前的审查提供检查结果。">Built an LLM-assisted static-analysis framework to inspect AI-agent skill packages for prompt injection, unsafe execution, and mismatches between stated and implemented behaviour. It produces findings for review before a skill is used.</p>
+<p data-zh="在 49 个技能包上评估框架，并将评估标签与分析流程分离。">Evaluated the framework on 49 skill packages with evaluation labels separated from the analysis pipeline.</p>
+<p class="tools">Python · LLMs · Static analysis · Evaluation</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/Skill_Guard" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a></div>
+
+</article><article class="compact-project" id="lunar">
+<div class="project-category"><span data-zh="语言模型">Language models</span> <span>2025–2026</span></div>
+<h3 data-zh="角色一致性的语言模型微调">Character-Consistent LLM Fine-Tuning</h3>
+<p data-zh="使用 LoRA／QLoRA 和两千余条经 OCR 整理的指令样本，适配 Qwen1.5 7B／14B 模型，目标是让聊天机器人保持更一致的角色和表达风格。">Adapted Qwen1.5 7B/14B models with LoRA/QLoRA and more than 2,000 OCR-derived instruction examples. The goal was to make a chatbot respond with a more consistent character and style.</p>
+<p data-zh="构建了包含检索、对话记忆、可控提示和微信接入的本地聊天机器人，将模型适配与交互应用结合。">Built a local chatbot with retrieval, conversational memory, controllable prompting, and WeChat integration to connect model adaptation with an interactive application.</p>
+<p class="tools">Qwen1.5 · LoRA / QLoRA · RAG · OCR</p>
+<div class="project-links"><a class="project-link" href="https://github.com/Wade-yyk/Lunar-comes-to-me" target="_blank" rel="noopener"><span data-zh="GitHub">GitHub</span> <span aria-hidden="true">↗</span></a><span data-zh="暂未公开" class="link-note">Temporarily private</span></div>
+
+</article></div></details>
+        <article class="project" id="opengl">
+<div class="project-category"><span data-zh="计算机图形学">Computer graphics</span> <span>2025</span></div>
+<h3 data-zh="OpenGL 动画引擎">OpenGL Animation Engine</h3>
+<p data-zh="构建自制 OpenGL 引擎，渲染 Minecraft 风格的动画场景。实现骨骼动画、关键帧运动、卡通着色、粒子效果和后处理运动模糊，以控制角色运动与最终视觉风格。">Built a custom OpenGL engine to render a Minecraft-style animated scene. Implemented skeletal animation, keyframe motion, cel shading, particle effects, and post-processing motion blur to control character movement and the final visual style.</p>
+<p class="tools">C++ · OpenGL · GLSL · Python</p>
+<figure class="video-demo"><video controls playsinline preload="metadata" width="1280" height="960" aria-label="OpenGL animation demonstration" data-zh-aria-label="OpenGL 动画演示"><source src="assets/opengl-animation.mp4" type="video/mp4"><a class="project-link" href="assets/opengl-animation.mp4" target="_blank" rel="noopener"><span data-zh="下载视频">Download video</span> <span aria-hidden="true">↗</span></a></video><figcaption data-zh="使用自制 OpenGL 引擎渲染的 22 秒动画。">A 22-second animation rendered with the custom OpenGL engine.</figcaption></figure>
+</article>
+      </section>
       <section id="education" aria-labelledby="education-title">
-        <div class="section-heading"><h2 id="education-title">Education</h2></div>
-        <article class="timeline-entry"><div><h3>University of Waterloo</h3><p>Master of Engineering<br>Systems Design Engineering</p><p class="muted">Expected completion: December 2026</p></div><p class="entry-date">2025–2026</p></article>
-        <article class="timeline-entry"><div><h3>University of Waterloo</h3><p>Bachelor of Computer Science, Honours<br>with Distinction</p><p class="muted">Artificial Intelligence Specialization</p></div><p class="entry-date">2020–2025</p></article>
-        <div class="honors"><h3>Selected honors</h3><p>President’s Scholarship, 2021<br>Term Distinction in seven academic terms, 2021–2024</p></div>
+        <div class="section-heading"><h2 data-zh="教育背景" id="education-title">Education</h2></div>
+        <article class="timeline-entry"><div><h3 data-zh="滑铁卢大学">University of Waterloo</h3><p data-zh="工程硕士（MEng）· 系统设计工程">Master of Engineering · Systems Design Engineering</p><p data-zh="预计毕业：2026 年 12 月" class="muted">Expected completion: December 2026</p><p class="grade"><span data-zh="已出分课程累计平均分：91.29 / 100">Current cumulative average: 91.29 / 100</span></p><p data-zh="截至 2026 年春季学期；2026 年秋季学期成绩待公布。" class="grade-note">Through Spring 2026; Fall 2026 grades are pending.</p></div><p class="entry-date">2025–2026</p></article>
+        <article class="timeline-entry"><div><h3 data-zh="滑铁卢大学">University of Waterloo</h3><p data-zh="荣誉计算机科学学士，获 Distinction 荣誉">Bachelor of Computer Science, Honours, with Distinction</p><p data-zh="人工智能专业方向" class="muted">Artificial Intelligence Specialization</p><p class="grade"><span data-zh="累计平均分：80.50 / 100">Cumulative average: 80.50 / 100</span></p></div><p class="entry-date">2020–2025</p></article>
+        <div class="honors"><h3 data-zh="部分荣誉">Selected honours</h3><p data-zh="President’s Scholarship，2021">President’s Scholarship, 2021</p><p data-zh="七个学期获 Term Distinction，2021–2024">Term Distinction in seven academic terms, 2021–2024</p></div>
       </section>
-
       <section id="experience" aria-labelledby="experience-title">
-        <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
-        <article class="timeline-entry"><div><h3>Project Assistant</h3><p>Guangzhou Kinte Electric Industrial Co., Ltd.</p><p class="muted">Python document automation, testing documentation, and cross-team project coordination.</p></div><p class="entry-date">May–Jul 2024</p></article>
-        <article class="timeline-entry"><div><h3>Data Science Intern</h3><p>Jian Li (Startup)</p><p class="muted">Web data collection, normalization, validation, and deduplication using Selenium and Python.</p></div><p class="entry-date">Sep–Nov 2023</p></article>
+        <div class="section-heading"><h2 data-zh="工作经历" id="experience-title">Experience</h2></div>
+        <article class="timeline-entry"><div><h3 data-zh="项目助理">Project Assistant</h3><p data-zh="广州 Kinte Electric Industrial Co., Ltd.">Guangzhou Kinte Electric Industrial Co., Ltd.</p><p data-zh="使用 Python 自动生成物流文件，减少手动排版工作。跟进测试缺陷、缺失物品与发货进度，并协调物流、生产和质量团队的信息。" class="experience-copy">Automated logistics-document generation with Python to reduce manual formatting. Tracked testing defects, missing goods, and shipment updates across logistics, production, and quality teams.</p></div><p class="entry-date"><span data-zh="2024.05–07">May–Jul 2024</span></p></article>
+        <article class="timeline-entry"><div><h3 data-zh="数据科学实习生">Data Science Intern</h3><p>Jian Li (Startup)</p><p data-zh="针对含 AJAX 分页和无限滚动的招聘页面构建 Selenium 爬虫。清洗并去重超过 3 GB、涵盖 963 个职位类别的数据，整理为可用于后续分析的结构化数据。" class="experience-copy">Built a Selenium crawler for recruitment pages with AJAX pagination and infinite scrolling. Cleaned and deduplicated more than 3 GB of records across 963 job classifications into structured data for analysis.</p></div><p class="entry-date"><span data-zh="2023.09–11">Sep–Nov 2023</span></p></article>
       </section>
-
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <p class="eyebrow">Get in touch</p>
-        <h2 id="contact-title">Let’s connect.</h2>
-        <p>I welcome conversations about computer vision, multimodal learning, and research opportunities.</p>
-        <a class="contact-email" href="mailto:k238yang@uwaterloo.ca">k238yang@uwaterloo.ca</a>
-      </section>
-      <footer><span>© 2026 Ke (Wade) Yang</span><span>Updated November 2026</span></footer>
+      <footer><span>© 2026 Ke (Wade) Yang</span><span data-zh="更新于 2026 年 12 月">Updated December 2026</span></footer>
     </main>
   </div>
 </body>

@@ -72,3 +72,44 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border
 @media(max-width:650px){.profile{max-height:none;overflow:visible}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{border:0;font-size:10pt;color:#111}.page{display:block;max-width:none;padding:0}.profile{position:static;padding:0 0 20px}.wordmark,.section-nav,.profile-links,.location{display:none}h1{font-size:25pt;margin-bottom:8px}h1 br{display:none}.position br{display:none}.position{font-size:11pt}main{padding:0}.intro h2{font-size:24pt}.intro,section{margin-bottom:23px}.section-heading h2{font-size:17pt}.contact{padding:18px}.project{break-inside:avoid}details:not([open]){display:none}footer{padding-bottom:0}a{color:inherit}.interests span{border:1px solid #ddd}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Bilingual project portfolio, December 2026. */
+.profile-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.profile-top .wordmark{margin:0}
+.language-toggle{font:600 .875rem/1.4 var(--sans);color:var(--teal);border:1px solid var(--line);border-radius:4px;background:white;padding:7px 12px;cursor:pointer}
+.language-toggle:hover{background:var(--soft);border-color:var(--teal)}
+.language-toggle:focus-visible,video:focus-visible{outline:3px solid #32969d;outline-offset:4px}
+.language-toggle[hidden]{display:none}
+.affiliation{font-size:1rem;margin:0 0 10px;font-weight:600;color:var(--blue)}
+.profile .position{margin-bottom:6px}
+.profile .section-nav{margin:25px 0}
+.social-links{row-gap:10px}
+.orcid-link{display:inline-flex;align-items:center;gap:5px}
+.orcid-icon{display:inline-grid;place-items:center;background:#a6ce39;color:#14250c;border-radius:50%;width:18px;height:18px;font:bold 11px/1 Arial,sans-serif}
+.sidebar-contact{margin-top:25px;padding-top:19px;border-top:1px solid var(--line)}
+.sidebar-contact h2{font:400 1.3rem/1.3 var(--serif);color:var(--blue);margin:0 0 9px}
+.sidebar-contact p{font-size:.875rem;line-height:1.65;color:var(--muted);margin:0 0 10px}
+.sidebar-contact .contact-email{font-size:.875rem}
+.intro h2{font:400 1.72rem/1.25 var(--serif);letter-spacing:-.025em;margin:0 0 22px}
+.research-keyword{font-size:1.08em;color:var(--teal)}
+.interests{gap:9px;margin-top:24px}
+.interests span{font-size:1rem;padding:7px 11px;font-weight:600}
+.project-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:13px}
+.project-link{font-size:.875rem;font-weight:600;white-space:nowrap;text-decoration:none;border-bottom:1px solid var(--line)}
+.project-link:hover{border-color:var(--teal)}
+.link-note{font-size:.8rem;color:var(--muted)}
+.project-category,.project-category span,.link-note,.timeline-entry .grade-note,footer{font-size:.875rem}
+.other-projects{margin:0 0 27px}
+.other-projects>.detail-copy{font-size:1rem}
+.other-projects .compact-project{padding-bottom:20px}
+.video-demo{margin:20px 0 0}
+.video-demo video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#101b22;border:1px solid var(--line);border-radius:5px}
+.video-demo figcaption{font-size:.875rem;line-height:1.6;color:var(--muted);margin-top:9px}
+.timeline-entry .grade{font-size:.94rem;font-weight:600;color:var(--teal);margin-top:10px}
+.timeline-entry .grade-note{font-size:.8rem;color:var(--muted);margin-top:3px}
+.timeline-entry .experience-copy{font-size:1rem;margin-top:10px;max-width:490px}
+html[lang="zh-CN"] body{font-family:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;line-height:1.85}
+html[lang="zh-CN"] .section-heading h2,html[lang="zh-CN"] .intro h2{font-family:var(--sans);font-weight:600;font-size:1.5rem}
+html[lang="zh-CN"] .project-category{font-size:.875rem}
+@media(max-width:650px){.profile-top{grid-column:1/-1;margin-bottom:21px}.profile .section-nav{margin:20px 0}.sidebar-contact{grid-column:1/-1;margin-top:21px;padding-top:17px}.sidebar-contact p{max-width:440px}.intro h2{font-size:1.65rem}.interests span{font-size:.94rem}.section-heading{align-items:flex-start}.section-heading>span{font-size:.8rem}.section-heading h2{font-size:1.5rem}.project-links{gap:7px 10px}}
+@media print{.profile-top,.sidebar-contact{display:none}.video-demo video{display:none}details{display:block!important}details>.detail-copy{display:block!important}.project-link{font-size:9pt}.interests span{font-size:10pt}}
