@@ -1,25 +1,18 @@
 # Ke (Wade) Yang — Academic Homepage
 
-A responsive academic homepage with selected projects, education, experience, and a downloadable CV. Built with plain HTML, CSS, and a small language-toggle script; no package installation or build step is required.
+Buildless HTML, CSS, and JavaScript site published at https://wade-yyk.github.io/About-me/.
 
-## GitHub Pages
+## Pages
 
-Expected website address: https://wade-yyk.github.io/About-me/
+- `index.html`: short overview and three visual project links.
+- `work.html`: project directory, short explanations, optional method notes, and links to the four SYDE 671 report websites.
+- `about.html`: education, grades, work history, and contact.
+- `graphics.html`: the OpenGL animation demo. The video appears only here.
 
-In repository **Settings → Pages**, use **Deploy from a branch**, choose **main**, select **/ (root)**, and save. The `.nojekyll` file allows the static files to be served directly.
+## Updating
 
-## Update the page
+Edit the English copy in HTML and its Chinese version in `data-zh` attributes. Chinese name: 杨恪. `script.js` handles the language buttons and keeps the choice while moving between pages in the same tab. New tabs start in English.
 
-- Edit `index.html` for biography, projects, education, and links.
-- English copy is visible in `index.html`; Chinese translations are in `data-zh` attributes. `script.js` switches languages and always starts in English.
-- English copy is visible in `index.html`; Chinese translations are in `data-zh` attributes. `script.js` switches languages and always starts in English.
-- Edit `styles.css` for colors, typography, and layout.
-- Replace `assets/Ke_Yang_CV.pdf` when the CV changes, keeping its filename.
-- The OpenGL demo is `assets/opengl-animation.mp4`. Keep the native video controls and avoid autoplay.
-- The OpenGL demo is `assets/opengl-animation.mp4`. Keep the native video controls and avoid autoplay.
-- Update the footer date after content changes.
-- If the website address changes, update both the canonical URL and `og:url` in `index.html`.
+Styles are in `styles.css`. The PDF is `assets/Ke_Yang_CV.pdf`; preserve its latest approved contents. Thumbnail sources are recorded in `assets/thumbs/README.md`. The video is `assets/opengl-animation.mp4`.
 
-Open `index.html` in a browser for a local preview. All styles, icons, and the CV use relative paths compatible with this repository's Pages address.
-
-Official setup guide: https://docs.github.com/en/pages/quickstart
+Preview with a static server, for example `python -m http.server 8765`. GitHub Pages serves the root of `main`; `.nojekyll` is intentional. Keep relative local paths so subpath hosting works.

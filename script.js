@@ -1,24 +1,32 @@
 "use strict";
 
-// English is the default on every visit. All translated strings are local.
-const languageToggle = document.getElementById("language-toggle");
-const translatedElements = [...document.querySelectorAll("[data-zh]")];
-const labelledElements = [...document.querySelectorAll("[data-zh-aria-label]")];
-const englishText = new Map(translatedElements.map(element => [element, element.textContent]));
-const englishLabels = new Map(labelledElements.map(element => [element, element.getAttribute("aria-label")]));
+// A new browser tab starts in English. Navigation in this tab keeps the choice.
+const textElements = [...document.querySelectorAll("[data-zh]")];
+const englishText = new Map(textElements.map(element => [element, element.textContent]));
+const attributeElements = [...document.querySelectorAll("[data-zh-alt], [data-zh-aria-label]")];
+const englishAttributes = new Map(attributeElements.map(element => [element, {
+  alt: element.getAttribute("alt"),
+  label: element.getAttribute("aria-label")
+}]));
+const languageButtons = [...document.querySelectorAll("[data-language]")];
 
-languageToggle.hidden = false;
-languageToggle.addEventListener("click", () => {
-  const chinese = document.documentElement.lang !== "zh-CN";
+function setLanguage(language) {
+  const chinese = language === "zh-CN";
   document.documentElement.lang = chinese ? "zh-CN" : "en";
-  translatedElements.forEach(element => {
+  textElements.forEach(element => {
     element.textContent = chinese ? element.dataset.zh : englishText.get(element);
   });
-  labelledElements.forEach(element => {
-    element.setAttribute("aria-label", chinese ? element.dataset.zhAriaLabel : englishLabels.get(element));
+  attributeElements.forEach(element => {
+    const original = englishAttributes.get(element);
+    if (element.hasAttribute("data-zh-alt")) element.setAttribute("alt", chinese ? element.dataset.zhAlt : original.alt);
+    if (element.hasAttribute("data-zh-aria-label")) element.setAttribute("aria-label", chinese ? element.dataset.zhAriaLabel : original.label);
   });
-  languageToggle.textContent = chinese ? "English" : "中文";
-  languageToggle.setAttribute("aria-label", chinese ? "切换到英文" : "Switch to Chinese");
-  languageToggle.setAttribute("aria-pressed", String(chinese));
-  document.title = chinese ? "Ke (Wade) Yang | 学术主页" : "Ke (Wade) Yang | Academic Homepage";
-});
+  languageButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.language === document.documentElement.lang)));
+  try { sessionStorage.setItem("ke-yang-language", document.documentElement.lang); } catch (_) { /* The switch also works without browser storage. */ }
+}
+
+let initialLanguage = "en";
+try { initialLanguage = sessionStorage.getItem("ke-yang-language") || "en"; } catch (_) { /* English is the default. */ }
+setLanguage(initialLanguage);
+document.querySelectorAll(".language-switch").forEach(element => { element.hidden = false; });
+languageButtons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language)));
