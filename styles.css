@@ -70,7 +70,8 @@ h3{font-size:1.2rem;line-height:1.35;font-weight:650;letter-spacing:-.015em}
 .feature-card:hover{text-decoration:none;border-color:#8fabb7;box-shadow:0 8px 20px #173d590c}
 .project-visual{aspect-ratio:16/10;overflow:hidden;background:#fff;border-bottom:1px solid var(--line);padding:0;display:grid;place-items:center}
 .project-visual img{width:100%;height:100%;object-fit:cover;min-height:0;max-height:100%}
-.visual-panoramas{background:#e9eef1}
+.visual-panoramas{background:#fff}
+.visual-panoramas img{width:90%;height:90%;object-fit:contain}
 .visual-timmies{background:#fff}
 .visual-reconstruction{background:#fff}
 .feature-copy{padding:18px 20px 20px;flex:1}
