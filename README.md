@@ -19,3 +19,5 @@ Styles are in `styles.css`. The PDF is `assets/Ke_Yang_CV.pdf`; preserve its lat
 Preview with a static server, for example `python -m http.server 8765`. GitHub Pages serves the root of `main`; `.nojekyll` is intentional. Keep relative local paths so subpath hosting works.
 
 Education records appear on Home and Background. The official Waterloo logo and provenance are in `assets/waterloo-logo.png` and `assets/waterloo-logo-source.txt`. Home project cards link directly to project pages.
+
+The project catalog uses a sticky left navigation on wide screens and stacked group links on phones. Footer Email buttons copy the address, with a bilingual confirmation and a manual-copy fallback.

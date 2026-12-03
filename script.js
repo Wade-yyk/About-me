@@ -9,6 +9,18 @@ const englishAttributes = new Map(attributeElements.map(element => [element, {
   label: element.getAttribute("aria-label")
 }]));
 const languageButtons = [...document.querySelectorAll("[data-language]")];
+const copyStatus = document.querySelector(".copy-status");
+let copyNotice = null;
+let copyNoticeTimer;
+
+function renderCopyStatus() {
+  if (!copyStatus || !copyNotice) return;
+  const chinese = document.documentElement.lang === "zh-CN";
+  copyStatus.textContent = copyNotice.copied
+    ? (chinese ? "邮箱已复制" : "Email copied")
+    : (chinese ? "请手动复制邮箱：" : "Please copy the email address: ") + copyNotice.email;
+  copyStatus.hidden = false;
+}
 
 function setLanguage(language) {
   const chinese = language === "zh-CN";
@@ -22,6 +34,7 @@ function setLanguage(language) {
     if (element.hasAttribute("data-zh-aria-label")) element.setAttribute("aria-label", chinese ? element.dataset.zhAriaLabel : original.label);
   });
   languageButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.language === document.documentElement.lang)));
+  renderCopyStatus();
   try { sessionStorage.setItem("ke-yang-language", document.documentElement.lang); } catch (_) { /* The switch also works without browser storage. */ }
 }
 
@@ -30,3 +43,38 @@ try { initialLanguage = sessionStorage.getItem("ke-yang-language") || "en"; } ca
 setLanguage(initialLanguage);
 document.querySelectorAll(".language-switch").forEach(element => { element.hidden = false; });
 languageButtons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language)));
+
+function copyWithSelection(email, button) {
+  const field = document.createElement("textarea");
+  field.value = email;
+  field.setAttribute("readonly", "");
+  field.style.cssText = "position:fixed;left:-9999px;top:0";
+  document.body.append(field);
+  field.select();
+  let copied = false;
+  try { copied = document.execCommand("copy"); } catch (_) { /* Show the address if copying is blocked. */ }
+  field.remove();
+  button.focus({ preventScroll: true });
+  return copied;
+}
+
+document.querySelectorAll("[data-copy-email]").forEach(button => {
+  button.addEventListener("click", async () => {
+    const email = button.dataset.copyEmail;
+    let copied = false;
+    try {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        await navigator.clipboard.writeText(email);
+        copied = true;
+      }
+    } catch (_) { /* Older browsers can use the selection fallback. */ }
+    if (!copied) copied = copyWithSelection(email, button);
+    clearTimeout(copyNoticeTimer);
+    copyNotice = { copied, email };
+    renderCopyStatus();
+    if (copied) copyNoticeTimer = setTimeout(() => {
+      copyNotice = null;
+      if (copyStatus) copyStatus.hidden = true;
+    }, 3500);
+  });
+});
