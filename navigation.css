@@ -1,0 +1,43 @@
+/* Compact header controls, with the active underline attached to its text. */
+.site-header .main-nav a{border-bottom:0;padding:8px 0;text-underline-offset:3px;text-decoration-thickness:2px;text-decoration-skip-ink:auto}
+.site-header .main-nav a[aria-current="page"],.site-header .main-nav a:hover{text-decoration-line:underline;text-decoration-color:var(--teal)}
+.site-header .header-actions{gap:12px}
+.site-header .header-cv{min-height:36px;padding:6px 10px;gap:7px;border-radius:7px;font-size:.875rem}
+.site-header .header-cv .icon{width:18px;height:18px}
+.site-header .language-switch{gap:1px;padding:2px;border-radius:20px}
+.site-header .language-switch button{min-width:28px;min-height:28px;padding:3px 6px;border-radius:15px;font-size:.875rem}
+.site-header .language-divider{padding:0 1px;font-size:.8125rem}
+
+/* Category headings and their individual project destinations. */
+.project-sidebar{max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow-y:auto;overscroll-behavior:contain;padding:5px 5px 5px 0;scrollbar-width:thin}
+.project-sidebar .project-side-nav{display:block}
+.project-nav-groups,.project-subnav{list-style:none;margin:0;padding:0}
+.project-sidebar .project-nav-groups{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+.project-sidebar .project-side-nav .button{width:100%;height:auto;min-height:44px;padding:10px 11px;gap:8px;line-height:1.5;color:var(--navy)}
+.project-sidebar .project-side-nav .button:focus-visible{outline-offset:0}
+.project-sidebar .project-side-nav .icon{width:20px;height:20px}
+.project-sidebar .project-subnav{display:grid;gap:2px;margin:9px 0 0 15px;padding-left:11px;border-left:1px solid var(--line)}
+.project-sidebar .project-subnav a{display:block;padding:6px 7px;border-radius:5px;color:var(--muted);font-size:.875rem;line-height:1.5;text-decoration:none;overflow-wrap:anywhere}
+.project-sidebar .project-subnav a:hover,.project-sidebar .project-subnav a:focus-visible{color:var(--teal);background:var(--soft);text-decoration:none;outline-offset:0}
+.projects-content .work-card:target{border-color:#6a9fa1;box-shadow:0 0 0 2px #086e7012}
+
+@media(max-width:800px){
+  .project-sidebar{position:static;max-height:none;overflow:visible;padding:0;margin-bottom:28px}
+  .project-sidebar .project-nav-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+  .project-nav-animation{grid-column:1/-1}
+  .project-sidebar .project-side-nav .button{padding:10px 9px}
+}
+@media(max-width:650px){
+  .site-header .main-nav a{padding:6px 0}
+  .site-header .header-cv{min-height:34px;padding:5px 8px;gap:6px}
+  .site-header .header-cv .icon{width:17px;height:17px}
+  .site-header .language-switch button{padding:2px 5px}
+  .project-sidebar .project-subnav{margin-left:10px;padding-left:8px}
+  .project-sidebar .project-subnav a{padding-inline:5px}
+}
+@media(max-width:359px){
+  .site-header .main-nav{gap:10px}
+  .project-sidebar .project-nav-groups{grid-template-columns:1fr}
+  .project-nav-animation{grid-column:auto}
+}
+@media print{.project-sidebar{max-height:none;overflow:visible}}

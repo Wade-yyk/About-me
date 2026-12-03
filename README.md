@@ -32,3 +32,5 @@ The nine `project-*.html` pages are reached through project previews, titles, an
 Panorama and colour alignment demos use actual assignment before/after image pairs with an automatic and draggable divider. Cup detection shows four recorded outputs from two scenes, with the detector stages labelled.
 
 UniSyn, SkillGuard, and the character-consistent chatbot have text-only project pages, without demo elements or animation scripts.
+
+`navigation.css` styles the compact global header and the grouped project sidebar. `project-previews.js` and `project-previews.css` animate six existing catalog previews using recorded project assets. They pause when off-screen or hidden and honour reduced-motion settings; a single page-level control pauses the previews. Media links continue to open the corresponding reference pages.
