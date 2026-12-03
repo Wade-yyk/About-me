@@ -6,9 +6,9 @@ Buildless HTML, CSS, and JavaScript site published at https://wade-yyk.github.io
 
 - `index.html`: short overview and three visual project links.
 - `timmies.html`: dedicated cup-detection project page and private-dataset notice.
-- `work.html`: project directory, short explanations, optional method notes, and links to the four SYDE 671 report websites.
+- `work.html`: project directory with short explanations and links to the nine project reference pages.
 - `about.html`: education, grades, work history, and contact.
-- `graphics.html`: the OpenGL animation demo. The video appears only here.
+- `graphics.html`: the OpenGL animation's implementation details. Its recorded video is also shown on `project-opengl.html`.
 
 ## Updating
 
@@ -21,3 +21,10 @@ Preview with a static server, for example `python -m http.server 8765`. GitHub P
 Education records appear on Home and Background. The official Waterloo logo and provenance are in `assets/waterloo-logo.png` and `assets/waterloo-logo-source.txt`. Home project cards link directly to project pages.
 
 The project catalog uses a sticky left navigation on wide screens and stacked group links on phones. Footer Email buttons copy the address, with a bilingual confirmation and a manual-copy fallback.
+
+
+## Project reference pages
+
+The nine `project-*.html` pages are reached through project previews, titles, and View project links. They are absent from the main navigation. Each page explains the work, its use, and possible applications, then links to the original report/code or existing detailed page at the bottom.
+
+`project-reference.css` controls the shared layout. `project-demos.js` and `project-demos.css` provide automatic method illustrations and video controls, with pause, reduced-motion and off-screen behavior. Explanatory animations are labelled separately from actual project outputs. They do not run the trained models in the browser.

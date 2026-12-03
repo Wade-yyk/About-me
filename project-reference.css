@@ -1,0 +1,30 @@
+.reference-intro{padding-top:31px;padding-bottom:33px}
+.reference-intro>.text-button{margin-bottom:22px}
+.reference-intro h1{font-size:3.1rem;max-width:900px;margin:0 0 18px;line-height:1.13}
+.reference-intro .lead{font-size:1.13rem;max-width:850px}
+.reference-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:start;padding-bottom:42px}
+.reference-demo{margin:0;min-width:0}
+.demo-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px;flex-wrap:wrap}
+.demo-heading h2{font:600 1rem/1.5 var(--sans);letter-spacing:0}
+.demo-kind{font-size:.8125rem;color:var(--muted);line-height:1.5}
+.reference-demo figcaption{font-size:.875rem;line-height:1.7;color:var(--muted);padding-top:12px;max-width:660px}
+.reference-facts{display:grid;gap:25px;padding-top:2px}
+.reference-facts section{border-bottom:1px solid var(--line);padding-bottom:23px}
+.reference-facts section:last-child{border:0;padding-bottom:0}
+.reference-facts h2{font:600 1.12rem/1.5 var(--sans);letter-spacing:0;margin-bottom:9px}
+.reference-facts p{font-size:1rem;line-height:1.75;color:#405766}
+.application-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:13px 0 0}
+.application-list li{font-size:.875rem;line-height:1.5;color:var(--teal);border:1px solid #c8dfdf;border-radius:7px;padding:7px 10px;background:#f3f8f8}
+.reference-details{border-top:1px solid var(--line);padding-top:22px;padding-bottom:34px}
+.reference-details a{font-size:.875rem;font-weight:600}
+.reference-evidence{border-top:1px solid var(--line);padding-top:28px;padding-bottom:31px}
+.reference-evidence h2{font:600 1.12rem/1.5 var(--sans);letter-spacing:0;margin-bottom:17px}
+.reference-evidence figure{margin:0;display:flex;align-items:center;gap:30px}
+.reference-evidence img{width:180px;height:160px;object-fit:contain;background:#fff;mix-blend-mode:multiply}
+.reference-evidence figcaption{font-size:.94rem;color:var(--muted);line-height:1.7;max-width:480px}
+html[lang="zh-CN"] .reference-intro h1{font-size:2.7rem}
+html[lang="zh-CN"] .reference-facts h2,html[lang="zh-CN"] .demo-heading h2,html[lang="zh-CN"] .reference-evidence h2{font:600 1.12rem/1.5 var(--sans)}
+@media(max-width:1000px){.reference-grid{gap:25px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.reference-intro h1{font-size:2.8rem}}
+@media(max-width:800px){.reference-grid{grid-template-columns:1fr;gap:30px}.reference-demo{max-width:690px}.reference-facts{grid-template-columns:1fr 1fr;gap:24px}.reference-facts section:last-child{grid-column:1/-1}.reference-facts section{padding-bottom:20px}.reference-intro{padding-top:24px}}
+@media(max-width:650px){.reference-intro{padding-top:23px;padding-bottom:25px}.reference-intro>.text-button{margin-bottom:20px}.reference-intro h1{font-size:2.3rem}.reference-intro .lead{font-size:1.06rem}.reference-grid{gap:27px;padding-bottom:29px}.reference-facts{grid-template-columns:1fr;gap:22px}.reference-facts section:last-child{grid-column:auto}.reference-details{padding-bottom:28px}.reference-evidence figure{display:block}.reference-evidence img{width:170px;margin-bottom:16px}html[lang="zh-CN"] .reference-intro h1{font-size:2.2rem}}
+@media print{.reference-intro{padding-top:0}.reference-intro>.text-button,.demo-toggle{display:none}.reference-grid{display:block}.reference-demo{margin-bottom:25px}.reference-facts{display:block}.reference-facts section{margin-bottom:18px}.reference-details{padding-bottom:0}}

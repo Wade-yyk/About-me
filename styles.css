@@ -215,3 +215,8 @@ html[lang="zh-CN"] .route-card h2{font-size:1.12rem}
 @media(max-width:800px){.projects-layout{display:block}.project-sidebar{position:static;padding-top:0;margin-bottom:28px}.project-side-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.project-side-nav .button{height:100%}.sidebar-title{margin-bottom:11px}}
 @media(max-width:650px){.project-side-nav{grid-template-columns:1fr}.project-side-nav .button{padding:11px 14px}.projects-content .work-section{padding-bottom:29px}.projects-content .other-work-band{padding-top:28px}.projects-content .work-card{padding:19px;gap:17px}.copy-status{bottom:18px}}
 @media print{.projects-layout{display:block}.project-sidebar,.copy-status{display:none}.projects-content .other-work-band{border:0}}
+
+/* Each project preview opens its independent overview. */
+.work-card>a.project-visual{color:inherit;text-decoration:none}
+.work-copy h3 a{color:inherit;text-decoration:none}
+.work-copy h3 a:hover{text-decoration:underline}
