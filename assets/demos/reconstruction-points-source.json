@@ -1,26 +1,46 @@
 {
-  "source_url": "https://wade-yyk.github.io/reconstuct_the_world/website/assets/shouban-point-cloud.js",
-  "source_sha256": "4296a51aae3cc3846f098cf14e9b609652c9cc52e126778f1c718f21375d7cf4",
-  "source_bytes": 1608342,
-  "original_point_count": 80410,
-  "finite_point_count": 80410,
-  "sampled_point_count": 2500,
+  "source_url": "https://wade-yyk.github.io/reconstuct_the_world/website/assets/q4-point-cloud.js",
+  "source_sha256": "083c32d17090e131b387058e5f761e4e2024fb251788ecee478e0755cdbb8f6b",
+  "source_bytes": 1552438,
+  "original_point_count": 77619,
+  "finite_point_count": 77619,
+  "sampled_point_count": 5000,
   "sampling": "Deterministic uniform indices across the finite source sequence, including first and last. RGB retained from the same original index. Coordinates remain in source orientation and scale; rounded to 7 decimal places. No invented points or colors.",
   "positions_format": "base64 little-endian Float32, triples XYZ",
   "colors_format": "base64 unsigned 8-bit RGB, triples in the same order",
   "original_finite_bounds": {
     "x": [
-      -0.5522888898849487,
-      0.5461457371711731
+      -2.9115467071533203,
+      4.76959228515625
     ],
     "y": [
-      -1.0764633417129517,
-      0.8355448842048645
+      -5.294719219207764,
+      3.4446001052856445
     ],
     "z": [
-      -0.49538031220436096,
-      0.5802465081214905
+      4.134533405303955,
+      10.026323318481445
     ]
   },
-  "output_bytes": 108975
+  "output_bytes": 219044,
+  "renderer_url": "https://wade-yyk.github.io/reconstuct_the_world/website/point-cloud.js",
+  "original_renderer_orientation": {
+    "axis_signs_after_mean_centering": [
+      -1,
+      -1,
+      1
+    ],
+    "yaw_radians": 0,
+    "pitch_radians": -0.17453292519943295,
+    "projection_y": "screen row = height/2 + rotatedY * scale * perspective (positive down)",
+    "mean_center_original_xyz": [
+      0.6061458572826856,
+      -0.31950686207768464,
+      6.2388930340091155
+    ],
+    "original_max_radius": 6.246657966017084,
+    "original_99th_percentile_fit_radius": 4.761676320693634,
+    "recommendation": "Keep JSON coordinates unchanged; in renderer mean-center, apply [-1,-1,+1], then yaw about Y and pitch about X. If using a positive-up projection (screenY=-y), change only the final screen projection convention consistently, not source coordinates."
+  },
+  "view_metadata": "Presentation parameters from the original renderer, added alongside unchanged sampled XYZ+RGB points."
 }

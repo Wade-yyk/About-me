@@ -5,7 +5,7 @@ Buildless HTML, CSS, and JavaScript site published at https://wade-yyk.github.io
 ## Pages
 
 - `index.html`: short overview and three visual project links.
-- `timmies.html`: dedicated cup-detection project page and private-dataset notice.
+- `timmies.html`: dedicated cup-detection method and results page.
 - `work.html`: project directory with short explanations and links to the nine project reference pages.
 - `about.html`: education, grades, work history, and contact.
 - `graphics.html`: the OpenGL animation's implementation details. Its recorded video is also shown on `project-opengl.html`.
@@ -28,3 +28,7 @@ The project catalog uses a sticky left navigation on wide screens and stacked gr
 The nine `project-*.html` pages are reached through project previews, titles, and View project links. They are absent from the main navigation. Each page explains the work, its use, and possible applications, then links to the original report/code or existing detailed page at the bottom.
 
 `project-reference.css` controls the shared layout. `project-demos.js` and `project-demos.css` provide automatic method illustrations and video controls, with pause, reduced-motion and off-screen behavior. Explanatory animations are labelled separately from actual project outputs. They do not run the trained models in the browser.
+
+Panorama and colour alignment demos use actual assignment before/after image pairs with an automatic and draggable divider. Cup detection shows four recorded outputs from two scenes, with the detector stages labelled.
+
+UniSyn, SkillGuard, and the character-consistent chatbot have text-only project pages, without demo elements or animation scripts.

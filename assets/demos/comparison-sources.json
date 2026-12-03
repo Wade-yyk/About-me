@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "name": "panorama-before.png",
+      "url": "https://wade-yyk.github.io/connect-the-world/output/a4/outdoor_1_2/overwrite.png",
+      "bytes": 4428978,
+      "width": 2075,
+      "height": 2261,
+      "sha256": "31ffa8990f34c02854bd2371bee91e643a175d58b219dbde401dbfd06772a38f"
+    },
+    {
+      "name": "panorama-after.png",
+      "url": "https://wade-yyk.github.io/connect-the-world/output/a4/outdoor_1_2/mosaic.png",
+      "bytes": 4706342,
+      "width": 2075,
+      "height": 2261,
+      "sha256": "2749fc0fde33de5fb946f94b7063141ea4ea59f5ae67b7bef0e3b18e3e5d01a0"
+    },
+    {
+      "name": "alignment-before.jpg",
+      "url": "https://wade-yyk.github.io/Photo-of-World/part-two/results/00458u/before.jpg",
+      "bytes": 301894,
+      "width": 1100,
+      "height": 935,
+      "sha256": "981e33e5e1138e4b100925fddd52e2d7ed68bd09e3cfdc41cd233b3c0bfb4f6e"
+    },
+    {
+      "name": "alignment-after.jpg",
+      "url": "https://wade-yyk.github.io/Photo-of-World/part-two/results/00458u/aligned.jpg",
+      "bytes": 281185,
+      "width": 1100,
+      "height": 935,
+      "sha256": "f672927238a3a3a06a6a8b2bb346b0fa81eead86b9af18da000e42cce51fcd43"
+    }
+  ],
+  "cases": {
+    "panorama": "Original report A.4 Outdoor 1 + 2. Reference image 2. Before is hard overwrite after geometric warping; after is weighted blending on the same canvas. Do not call before unaligned or raw concatenation.",
+    "alignment": "Original locomotive 00458u slider. Before is unaligned RGB channels on the same canvas; after is pyramid NCC alignment. Base aligned.jpg, overlaid before.jpg clipped by comparison-slider range0-100."
+  },
+  "web_derivatives": [
+    {
+      "source_url": "https://wade-yyk.github.io/connect-the-world/output/a4/outdoor_1_2/overwrite.png",
+      "width": 1400,
+      "height": 1525,
+      "bytes": 448756,
+      "conversion": "Full-image WebP quality90, maxwidth1400px; no crop, identicalresize for before/afterpair. Originalpixels unchangedapartfromformatcompression/resampling.",
+      "file": "panorama-before.webp"
+    },
+    {
+      "source_url": "https://wade-yyk.github.io/connect-the-world/output/a4/outdoor_1_2/mosaic.png",
+      "width": 1400,
+      "height": 1525,
+      "bytes": 419924,
+      "conversion": "Full-image WebP quality90, maxwidth1400px; no crop, identicalresize for before/afterpair. Originalpixels unchangedapartfromformatcompression/resampling.",
+      "file": "panorama-after.webp"
+    },
+    {
+      "source_url": "https://wade-yyk.github.io/Photo-of-World/part-two/results/00458u/before.jpg",
+      "width": 1100,
+      "height": 935,
+      "bytes": 225250,
+      "conversion": "Full-image WebP quality90, maxwidth1400px; no crop, identicalresize for before/afterpair. Originalpixels unchangedapartfromformatcompression/resampling.",
+      "file": "alignment-before.webp"
+    },
+    {
+      "source_url": "https://wade-yyk.github.io/Photo-of-World/part-two/results/00458u/aligned.jpg",
+      "width": 1100,
+      "height": 935,
+      "bytes": 210982,
+      "conversion": "Full-image WebP quality90, maxwidth1400px; no crop, identicalresize for before/afterpair. Originalpixels unchangedapartfromformatcompression/resampling.",
+      "file": "alignment-after.webp"
+    }
+  ],
+  "recommended_captions": {
+    "panorama": {
+      "en": "Both images are already aligned. Compare a hard overwrite seam with weighted blending.",
+      "zh": "两张图都已完成几何对齐。这里对比直接覆盖产生的接缝与加权融合的结果。"
+    },
+    "alignment": {
+      "en": "Compare the same image area before and after aligning the red, green, and blue channels.",
+      "zh": "对比同一区域的红、绿、蓝通道对齐前后效果。"
+    }
+  }
+}

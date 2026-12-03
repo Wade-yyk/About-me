@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "src": "assets/demos/cup-detection-2.webp",
+      "caption_en": "Refined detector · Single cup",
+      "caption_zh": "改进后检测器 · 单个杯子",
+      "description_en": "The predicted cup category matches the reference in this example.",
+      "description_zh": "这个实例的杯子类别与人工标记一致。"
+    },
+    {
+      "src": "assets/demos/cup-detection-4.webp",
+      "caption_en": "Refined detector · Cup and bag",
+      "caption_zh": "改进后检测器 · 杯子与纸袋",
+      "description_en": "The recorded result marks only the cup in this scene.",
+      "description_zh": "这个场景的记录结果只标出了杯子。"
+    },
+    {
+      "src": "assets/demos/cup-detection-1.webp",
+      "caption_en": "Earlier detector · Single cup",
+      "caption_zh": "早期检测器 · 单个杯子",
+      "description_en": "The cup is found, but its category differs from the reference.",
+      "description_zh": "找到了杯子，但类别与人工标记不一致。"
+    },
+    {
+      "src": "assets/demos/cup-detection-3.webp",
+      "caption_en": "Earlier detector · Cup and bag",
+      "caption_zh": "早期检测器 · 杯子与纸袋",
+      "description_en": "The logo on the bag is also marked as a cup.",
+      "description_zh": "袋子上的标志也被误判为杯子。"
+    }
+  ]
+}

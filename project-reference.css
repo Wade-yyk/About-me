@@ -9,6 +9,9 @@
 .demo-kind{font-size:.8125rem;color:var(--muted);line-height:1.5}
 .reference-demo figcaption{font-size:.875rem;line-height:1.7;color:var(--muted);padding-top:12px;max-width:660px}
 .reference-facts{display:grid;gap:25px;padding-top:2px}
+.reference-text-only{display:block}
+.reference-text-only .reference-facts{grid-template-columns:1fr 1fr;gap:30px}
+.reference-text-only .reference-facts section:last-child{grid-column:1/-1}
 .reference-facts section{border-bottom:1px solid var(--line);padding-bottom:23px}
 .reference-facts section:last-child{border:0;padding-bottom:0}
 .reference-facts h2{font:600 1.12rem/1.5 var(--sans);letter-spacing:0;margin-bottom:9px}
@@ -27,4 +30,5 @@ html[lang="zh-CN"] .reference-facts h2,html[lang="zh-CN"] .demo-heading h2,html[
 @media(max-width:1000px){.reference-grid{gap:25px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.reference-intro h1{font-size:2.8rem}}
 @media(max-width:800px){.reference-grid{grid-template-columns:1fr;gap:30px}.reference-demo{max-width:690px}.reference-facts{grid-template-columns:1fr 1fr;gap:24px}.reference-facts section:last-child{grid-column:1/-1}.reference-facts section{padding-bottom:20px}.reference-intro{padding-top:24px}}
 @media(max-width:650px){.reference-intro{padding-top:23px;padding-bottom:25px}.reference-intro>.text-button{margin-bottom:20px}.reference-intro h1{font-size:2.3rem}.reference-intro .lead{font-size:1.06rem}.reference-grid{gap:27px;padding-bottom:29px}.reference-facts{grid-template-columns:1fr;gap:22px}.reference-facts section:last-child{grid-column:auto}.reference-details{padding-bottom:28px}.reference-evidence figure{display:block}.reference-evidence img{width:170px;margin-bottom:16px}html[lang="zh-CN"] .reference-intro h1{font-size:2.2rem}}
+@media(max-width:650px){.reference-text-only .reference-facts{grid-template-columns:1fr;gap:22px}.reference-text-only .reference-facts section:last-child{grid-column:auto}}
 @media print{.reference-intro{padding-top:0}.reference-intro>.text-button,.demo-toggle{display:none}.reference-grid{display:block}.reference-demo{margin-bottom:25px}.reference-facts{display:block}.reference-facts section{margin-bottom:18px}.reference-details{padding-bottom:0}}

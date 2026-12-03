@@ -1,0 +1,53 @@
+{
+  "conversion": "WebP quality92; original dimensions and annotations retained.",
+  "images": [
+    {
+      "file": "cup-detection-1.webp",
+      "source_document": "Assignment Analysis 5.docx",
+      "entry": "word/media/image2.jpg",
+      "source_sha256": "40be2a7c58b8ad46a425ca407d91a40612bcae9b1d90dff6a97f413d8975e879",
+      "stage": "Before stage 2",
+      "scene": "Single Always Fresh Tim Hortons cup",
+      "size": [
+        660,
+        701
+      ]
+    },
+    {
+      "file": "cup-detection-2.webp",
+      "source_document": "Assignment Analysis 5.docx",
+      "entry": "word/media/image14.jpg",
+      "source_sha256": "54ecafd039317b240ec5c0c37f2fbb6381149b3586922e3ae1ad4b7801ab1982",
+      "stage": "After stage 2",
+      "scene": "Single Always Fresh Tim Hortons cup",
+      "size": [
+        660,
+        701
+      ]
+    },
+    {
+      "file": "cup-detection-3.webp",
+      "source_document": "Assignment Analysis 5.docx",
+      "entry": "word/media/image17.png",
+      "source_sha256": "594c2edfae1b0cee39091106761ab05d697f29a06011c1b6b8d8e4a6d95a4ae5",
+      "stage": "Before stage 1",
+      "scene": "Tim Hortons paper bag beside cup",
+      "size": [
+        2000,
+        1500
+      ]
+    },
+    {
+      "file": "cup-detection-4.webp",
+      "source_document": "Assignment Analysis 5.docx",
+      "entry": "word/media/image25.png",
+      "source_sha256": "7b2d23126596da0ed32550169b75045bd202f3913c04e28db4368532c6c70e63",
+      "stage": "After stage 1",
+      "scene": "Tim Hortons paper bag beside cup",
+      "size": [
+        2000,
+        1500
+      ]
+    }
+  ]
+}
