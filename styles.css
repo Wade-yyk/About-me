@@ -35,7 +35,7 @@ h3{font-size:1.2rem;line-height:1.35;font-weight:650;letter-spacing:-.015em}
 .header-cv:hover,.primary:hover{background:#235976;color:#fff}
 .language-switch{display:flex;align-items:center;gap:2px;padding:4px;border:1px solid var(--line);border-radius:24px;background:var(--soft)}
 .language-switch[hidden]{display:none}
-.language-switch>.icon{width:17px;height:17px;margin:0 4px 0 5px;color:var(--muted)}
+.language-divider{color:var(--muted);padding:0 1px;font-size:.875rem;line-height:1;user-select:none}
 .language-switch button{border:0;background:transparent;color:var(--muted);padding:5px 8px;min-height:32px;border-radius:17px;font-size:.875rem;line-height:1.4;cursor:pointer}
 .language-switch button[aria-pressed="true"]{background:var(--navy);color:white;box-shadow:0 1px 3px #173d5920}
 .language-switch button:hover{box-shadow:0 0 0 1px var(--navy)}
