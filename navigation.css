@@ -1,6 +1,7 @@
 /* Compact header controls, with the active underline attached to its text. */
-.site-header .main-nav a{border-bottom:0;padding:8px 0;text-underline-offset:3px;text-decoration-thickness:2px;text-decoration-skip-ink:auto}
-.site-header .main-nav a[aria-current="page"],.site-header .main-nav a:hover{text-decoration-line:underline;text-decoration-color:var(--teal)}
+.site-header .main-nav a{border-bottom:0;padding:8px 0;text-decoration:none}
+.site-header .main-nav a>span{text-decoration:none;text-underline-offset:1px;text-decoration-thickness:2px;text-decoration-skip-ink:auto}
+.site-header .main-nav a[aria-current="page"]>span,.site-header .main-nav a:hover>span{text-decoration-line:underline;text-decoration-color:var(--teal)}
 .site-header .header-actions{gap:12px}
 .site-header .header-cv{min-height:36px;padding:6px 10px;gap:7px;border-radius:7px;font-size:.875rem}
 .site-header .header-cv .icon{width:18px;height:18px}
